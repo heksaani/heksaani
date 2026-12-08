@@ -33,13 +33,13 @@
 <!--START_SECTION:waka-->
 
 ```rust
-From: 27 August 2024 - To: 06 December 2026
+From: 27 August 2024 - To: 07 December 2026
 
 Total Time: 643 hrs 17 mins
 
 Python          380 hrs 54 mins       >>>>>>>>>>>>>>-----------   54.05 %
-Markdown        103 hrs 52 mins       >>>>---------------------   14.74 %
-Other           61 hrs 26 mins        >>-----------------------   08.72 %
+Markdown        103 hrs 53 mins       >>>>---------------------   14.74 %
+Other           61 hrs 27 mins        >>-----------------------   08.72 %
 Nextflow        33 hrs 59 mins        >------------------------   04.82 %
 Text            25 hrs 1 min          >------------------------   03.55 %
 Bash            14 hrs 32 mins        >------------------------   02.06 %
