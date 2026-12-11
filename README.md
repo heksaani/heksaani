@@ -33,18 +33,18 @@
 <!--START_SECTION:waka-->
 
 ```rust
-From: 27 August 2024 - To: 09 December 2026
+From: 27 August 2024 - To: 10 December 2026
 
-Total Time: 646 hrs 36 mins
+Total Time: 647 hrs 19 mins
 
-Python          381 hrs 3 mins        >>>>>>>>>>>>>------------   53.76 %
-Markdown        103 hrs 53 mins       >>>>---------------------   14.66 %
-Other           62 hrs 10 mins        >>-----------------------   08.77 %
-Nextflow        33 hrs 59 mins        >------------------------   04.80 %
+Python          381 hrs 3 mins        >>>>>>>>>>>>>------------   53.71 %
+Markdown        104 hrs 11 mins       >>>>---------------------   14.69 %
+Other           62 hrs 10 mins        >>-----------------------   08.76 %
+Nextflow        33 hrs 59 mins        >------------------------   04.79 %
 Text            25 hrs 2 mins         >------------------------   03.53 %
-Bash            14 hrs 46 mins        >------------------------   02.08 %
+Bash            14 hrs 47 mins        >------------------------   02.09 %
 JavaScript      12 hrs 58 mins        -------------------------   01.83 %
-Docker          11 hrs 35 mins        -------------------------   01.64 %
+Docker          11 hrs 35 mins        -------------------------   01.63 %
 SQL             9 hrs 56 mins         -------------------------   01.40 %
 CSV             8 hrs 27 mins         -------------------------   01.19 %
 ```
